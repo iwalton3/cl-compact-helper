@@ -1,1 +1,8 @@
-{ "name": "self-compact", "version": "0.1.0", "description": "Lets Claude read its context usage and compact at a natural break, with a continuation note" }
+{
+  "name": "self-compact",
+  "version": "0.1.0",
+  "description": "Lets Claude read its context usage and compact at a natural break, with a continuation note",
+  "author": { "name": "Izzie Walton", "email": "izzie@iwalton.com" },
+  "license": "MIT",
+  "repository": "https://github.com/iwalton3/cl-compact-helper"
+}

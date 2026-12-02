@@ -1,0 +1,21 @@
+{
+  "name": "cl-compact-helper",
+  "description": "The self-compact mod for Claude Code: compact at a natural break, with a continuation note",
+  "owner": {
+    "name": "Izzie Walton",
+    "email": "izzie@iwalton.com"
+  },
+  "plugins": [
+    {
+      "name": "self-compact",
+      "description": "Lets Claude read its context usage and compact at a natural break, with a continuation note",
+      "version": "0.1.0",
+      "author": {
+        "name": "Izzie Walton",
+        "email": "izzie@iwalton.com"
+      },
+      "license": "MIT",
+      "source": "./"
+    }
+  ]
+}

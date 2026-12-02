@@ -39,8 +39,14 @@ The mod gives Claude two tools:
 This is an early-access Claude Code mod (function hooks). The plugin API may change between
 releases.
 
-Copy or clone this folder to `~/.claude/mods/self-compact/` and start a new session. To try it
-for a single session, run `claude --plugin-dir /path/to/self-compact` instead.
+Install it from this repository's marketplace (Claude Code 2.1.275 or later):
+
+```
+/plugin install self-compact --marketplace iwalton3/cl-compact-helper
+```
+
+Or clone this repository to `~/.claude/mods/self-compact/` and start a new session. To try it
+for a single session, run `claude --plugin-dir /path/to/cl-compact-helper` instead.
 
 To check it type-checks: Claude Code writes the API's type declarations to
 `.claude-plugin/types/` when it loads the mod, and that folder is not committed. After the first
@@ -69,3 +75,7 @@ Where the `self-compact` mod's tools are loaded (`mcp__self-compact__context_usa
   when the next step is already decided and needs nobody; otherwise leave it false and say why
   you stopped.
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
